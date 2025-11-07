@@ -915,3 +915,11 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# Allow tracked source directories
+!app/
+!lib/
+!public/
+!app/**
+!lib/**
+!public/**
